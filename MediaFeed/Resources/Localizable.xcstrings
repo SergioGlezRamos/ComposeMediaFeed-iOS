@@ -1,0 +1,18 @@
+{
+  "sourceLanguage" : "es",
+  "strings" : {
+    "%lld comentarios" : {
+      "localizations" : {
+        "es" : {
+          "variations" : {
+            "plural" : {
+              "one" : { "stringUnit" : { "state" : "translated", "value" : "%lld comentario" } },
+              "other" : { "stringUnit" : { "state" : "translated", "value" : "%lld comentarios" } }
+            }
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}
