@@ -37,7 +37,7 @@ private struct RouteDestination: View {
 
     var body: some View {
         switch route {
-        case .creator: EmptyView()
+        case .creator(let id): CreatorScreen(creatorID: id)
         case .videos: EmptyView()
         case .settings: EmptyView()
         case .signIn: EmptyView()
