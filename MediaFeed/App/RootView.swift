@@ -15,7 +15,7 @@ struct RootView: View {
         }
         .tint(Theme.primary)
         .preferredColorScheme(router.isImmersive ? .dark : settings.themeMode.colorScheme)
-        .fullScreenCover(isPresented: $bindableRouter.isCameraPresented) { EmptyView() }
+        .fullScreenCover(isPresented: $bindableRouter.isCameraPresented) { CameraScreen() }
     }
 
     private func stack(for tab: AppTab, @ViewBuilder root: () -> some View) -> some View {
