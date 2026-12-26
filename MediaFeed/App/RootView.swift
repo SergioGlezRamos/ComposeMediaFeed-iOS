@@ -11,7 +11,7 @@ struct RootView: View {
             Tab(value: AppTab.home) { stack(for: .home) { FeedScreen() } }
             Tab(value: AppTab.friends) { stack(for: .friends) { FriendsScreen() } }
             Tab(value: AppTab.inbox) { stack(for: .inbox) { InboxScreen() } }
-            Tab(value: AppTab.profile) { stack(for: .profile) { Text("Perfil") } }
+            Tab(value: AppTab.profile) { stack(for: .profile) { ProfileScreen() } }
         }
         .tint(Theme.primary)
         .preferredColorScheme(router.isImmersive ? .dark : settings.themeMode.colorScheme)
