@@ -11,7 +11,7 @@ struct RootView: View {
             Tab(value: AppTab.home) { stack(for: .home) { FeedScreen() } }
             Tab(value: AppTab.friends) { stack(for: .friends) { FriendsScreen() } }
             Tab(value: AppTab.inbox) { stack(for: .inbox) { InboxScreen() } }
-            Tab(value: AppTab.profile) { stack(for: .profile) { Text("Perfil") } }
+            Tab(value: AppTab.profile) { stack(for: .profile) { ProfileScreen() } }
         }
         .tint(Theme.primary)
         .preferredColorScheme(router.isImmersive ? .dark : settings.themeMode.colorScheme)
@@ -39,7 +39,7 @@ private struct RouteDestination: View {
         switch route {
         case .creator(let id): CreatorScreen(creatorID: id)
         case .videos(let source, let startID): VideoListScreen(source: source, startID: startID)
-        case .settings: EmptyView()
+        case .settings: SettingsScreen()
         case .signIn: SignInScreen()
         }
     }
