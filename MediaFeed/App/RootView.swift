@@ -10,7 +10,7 @@ struct RootView: View {
         TabView(selection: Binding(get: { router.selectedTab }, set: { router.select($0) })) {
             Tab(value: AppTab.home) { stack(for: .home) { FeedScreen() } }
             Tab(value: AppTab.friends) { stack(for: .friends) { FriendsScreen() } }
-            Tab(value: AppTab.inbox) { stack(for: .inbox) { Text("Bandeja") } }
+            Tab(value: AppTab.inbox) { stack(for: .inbox) { InboxScreen() } }
             Tab(value: AppTab.profile) { stack(for: .profile) { Text("Perfil") } }
         }
         .tint(Theme.primary)
