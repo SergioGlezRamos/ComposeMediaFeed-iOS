@@ -26,6 +26,7 @@ struct FeedScreen: View {
             .background(Color.black.ignoresSafeArea())
             .overlay(alignment: .top) { tabs }
             .toolbarVisibility(.hidden, for: .navigationBar)
+            .commentsSheet(for: $commentedVideo)
     }
 
     @ViewBuilder
