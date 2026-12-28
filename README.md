@@ -39,7 +39,7 @@ Open `MediaFeed.xcodeproj` and run the `MediaFeed` scheme. To install it on an i
 
 ## Tests
 
-Run them from Xcode with ⌘U. They also run on GitHub Actions.
+Run them from Xcode with ⌘U.
 
 ## Branches
 
