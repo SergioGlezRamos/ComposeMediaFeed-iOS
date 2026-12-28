@@ -32,7 +32,15 @@ jobs:
             -scheme MediaFeed \
             -destination "id=$SIMULATOR_ID" \
             -resultBundlePath resultados.xcresult \
-            CODE_SIGNING_ALLOWED=NO
+            CODE_SIGNING_ALLOWED=NO | tee xcodebuild.log
+      - name: Mostrar errores
+        if: failure()
+        run: |
+          grep -E "error:|✘" xcodebuild.log | sort -u | head -40 > errores.txt || true
+          split -l 10 errores.txt parte_
+          for f in parte_*; do
+            echo "::error::$(sed "s|$PWD/||g; s/%/%25/g" "$f" | awk "{printf \"%s%%0A\", \$0}")"
+          done
       - name: Guardar resultados
         if: failure()
         uses: actions/upload-artifact@v7
